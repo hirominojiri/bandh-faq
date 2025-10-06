@@ -6,12 +6,12 @@
 <title>お客様大感謝祭 よくある質問（顧客用・最終版）</title>
 <style>
 :root{ --brand:#b80d2e; --ink:#1a1a1a; --muted:#6b7280; --bg:#f6f6f7; --card:#fff; --border:#e5e7eb; --radius:14px; --shadow:0 6px 20px rgba(0,0,0,.06); }
-html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,'Noto Sans JP','Hiragino Kaku Gothic ProN','メイリオ',Meiryo,sans-serif}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family: "メイリオ",meiryo,"ＭＳ Ｐゴシック","ヒラギノ角ゴ Pro W3",sans-serif;}
 .container{max-width:1000px;margin:28px auto;padding:0 16px}
 header.site{background:#fff;box-shadow:var(--shadow);border-bottom:1px solid var(--border)}
 .site-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:10px 16px}
 .logo{height:42px;display:block}
-.title{font-size:clamp(16px,4vw,28px);font-weight:900;margin:0 white-space:nowrap; overflow:hidden; text-overflow:ellipsis; word-break:keep-all; }
+.title{font-size:clamp(16px,4vw,28px);font-weight:900;margin:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; word-break:keep-all; }
 .lead{color:var(--muted);margin:.3rem 0 0;font-size:14px}
 .search{position:sticky;top:0;z-index:9;background:#fff;padding:12px 16px;border-bottom:1px solid var(--border)}
 .search input{width:100%;padding:12px 14px;border:1px solid var(--border);border-radius:999px;font-size:15px}
@@ -184,6 +184,22 @@ details.qa.jump-pop { animation: qaJumpPop 1100ms ease; }
   line-height: 1.8;
   font-weight: 800;
 }
+
+</style>
+<style>
+
+/* === Meiryo compact layer (visual parity tweak) === */
+html, body { 
+  letter-spacing: -0.02em;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+/* headings slightly tighter */
+h1, h2, h3, .title, .q { letter-spacing: -0.015em; }
+/* buttons and tabs: reduce horizontal padding a touch to offset wider glyphs */
+.contact-actions .btn, .featured .featured-grid a { padding-left: 12px; padding-right: 12px; }
+/* keep body copy readable */
+p, li, .a { line-height: 1.75; }
 
 </style>
 </head>
